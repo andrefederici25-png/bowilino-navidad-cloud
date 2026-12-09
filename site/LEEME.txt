@@ -1,0 +1,14 @@
+BOWILIÑO · TIENDA NAVIDEÑA PARA PERRITOS
+
+Esta carpeta contiene el sitio que sirve Cloudflare Workers. La versión publicada está en:
+https://bowilino-navidad.mis-tareas-cloud.workers.dev/
+
+Para probar los favoritos en la nube:
+1. Abre la página publicada.
+2. Pulsa el corazón de cualquier producto.
+3. Abre Favoritos para ver los productos guardados.
+4. Recarga y confirma que el favorito sigue ahí y aparece sincronizado.
+
+El Worker se llama bowilino-navidad y usa la base D1 bowilino-navidad-db, tabla favoritos. Las instrucciones para desarrollo y publicación están en el README.md de la carpeta raíz del proyecto.
+
+Los precios son ficticios para fines escolares. La página no vende productos ni procesa pagos.

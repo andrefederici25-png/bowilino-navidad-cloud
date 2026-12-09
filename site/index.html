@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5eee1" />
+    <meta name="description" content="Bowiliño, la tienda navideña para consentir a tu mejor amigo." />
+    <title>Bowiliño · Navidad para patitas felices</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="christmas.css" />
+    <link rel="stylesheet" href="cloud-favorites.css" />
+  </head>
+  <body>
+    <div class="snowfall" id="snowfall" aria-hidden="true"></div>
+    <div class="loader" id="loader" aria-label="Bienvenida a Bowiliño">
+      <div class="loader-snow snow-one">✦</div><div class="loader-snow snow-two">✧</div>
+      <div class="loader-card"><img src="assets/bowilino.png" alt="Bowiliño, un Border Collie navideño" /><span>preparando la Navidad...</span></div>
+      <div class="loader-track"><i></i></div>
+    </div>
+    <div class="announcement"><span>✦</span> Una Navidad más calientita para tu mejor amigo <span>✦</span></div>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Bowiliño, inicio"><img src="assets/bowilino.png" alt="" /><span>bowiliño<small>pet shop · edición navideña</small></span></a>
+      <nav class="main-nav" aria-label="Secciones">
+        <button data-view="ropa" class="nav-link active">Ropita</button><button data-view="comida" class="nav-link">Croquetas</button><button data-view="juguetes" class="nav-link">Juguetes</button><button data-view="cursos" class="nav-link">Escuela canina</button>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button theme-button" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema"><span>☾</span></button>
+        <button class="icon-button search-button" id="searchOpen" aria-label="Buscar">⌕</button>
+        <button class="favorites-link" id="favoritesView" aria-label="Ver lista de favoritos"><span aria-hidden="true">♡</span><small>Favoritos</small><b id="favoriteCount">0</b></button>
+        <button class="cart-button" id="cartOpen"><span>Mi carrito</span><b id="cartCount">0</b><span class="bag-icon">♧</span></button>
+      </div>
+    </header>
+    <div class="search-panel" id="searchPanel" hidden><label for="searchInput">¿Qué necesita tu peludo?</label><div class="search-row"><input id="searchInput" type="search" placeholder="Busca ropa, croquetas, juguetes..." /><button id="searchClose" aria-label="Cerrar búsqueda">×</button></div><p id="searchHint">Escribe para encontrar productos y cursos.</p></div>
+    <main id="inicio">
+      <section class="hero wrap">
+        <div class="hero-copy"><div class="eyebrow"><span class="dot"></span> TEMPORADA DE ABRAZOS Y COLITAS</div><h1>La Navidad<br />se vive <em>en patitas.</em></h1><p>Regalos cómodos, ricos y divertidos para que tu compañero también sea parte de la magia.</p><div class="hero-actions"><button class="primary-button" data-jump="catalog">Explorar la tienda <span>↗</span></button><button class="text-button" data-view="cursos">Conoce nuestra escuela <span>→</span></button></div><div class="hero-note"><span>🐾</span><span><strong>Hecho para ellos</strong><small>Pequeños detalles, grandes colitas felices</small></span></div></div>
+        <div class="hero-art"><div class="hero-glow"></div><div class="garland">✦　✧　✦　✧　✦</div><div class="photo-frame"><img src="assets/bowilino.png" alt="Ilustración de Bowiliño: dos perritos con un letrero de madera" /></div><div class="gift-sticker">REGALITOS<br />CON AMOR <span>♡</span></div><div class="paw paw-a">🐾</div><div class="paw paw-b">❄</div><div class="hero-caption"><span>COLITA CONTENTA</span><b>ES NUESTRO<br />REGALO FAVORITO</b></div></div>
+      </section>
+      <section class="shop-bar wrap" aria-label="Encuentra la talla de tu perro"><div class="shop-bar-title"><span class="bar-icon">🐕</span><div><strong>Primero, su tallita</strong><small>Desliza según el peso de tu perrito</small></div></div><div class="weight-control"><input id="weightRange" type="range" min="1" max="50" value="8" aria-label="Peso del perro en kilogramos" /><div class="range-labels"><span>1 kg</span><span id="weightValue">8 kg · Pequeño</span><span>50 kg</span></div></div><div class="size-badge" id="sizeBadge"><span>✦</span> Talla pequeña</div></section>
+      <section class="catalog-section wrap" id="catalog"><div class="section-heading"><div><div class="eyebrow">UN DETALLE PARA CADA COLITA</div><h2>Encuentra su <em>favorito</em></h2></div><p>Explora la colección navideña<br />pensada para compartir.</p></div>
+        <div class="category-tabs" role="tablist" aria-label="Categorías"><button role="tab" data-view="ropa" class="category-tab active"><span>🧣</span> Ropita <small>9 prendas</small></button><button role="tab" data-view="comida" class="category-tab"><span>🥣</span> Croquetas <small>3 opciones</small></button><button role="tab" data-view="juguetes" class="category-tab"><span>🧸</span> Juguetes <small>5 favoritos</small></button><button role="tab" data-view="cursos" class="category-tab"><span>🎓</span> Escuela canina <small>3 cursos</small></button></div>
+        <div class="favorites-status" id="favoritesStatus" role="status" aria-live="polite"><span aria-hidden="true">☁</span> Conectando favoritos…</div>
+        <div class="collection-head"><div><h3 id="collectionTitle">Ropita de invierno</h3><p id="collectionIntro">Suéteres suaves para paseos con aire de fiesta.</p></div><div class="collection-tools"><span class="result-count" id="resultCount"></span><select id="sortSelect" aria-label="Ordenar productos"><option value="featured">Más queridos</option><option value="low">Precio: menor a mayor</option><option value="high">Precio: mayor a menor</option></select></div></div>
+        <div class="size-filter" id="sizeFilter"><span>Elige su tamaño:</span><button data-size="chico">Pequeño</button><button data-size="mediano">Mediano</button><button data-size="grande">Grande</button><span class="size-help">¿No sabes? Usa la barrita de peso ↑</span></div>
+        <div class="price-filter" id="foodFilter" hidden><span>Elige por presupuesto:</span><button data-food="all" class="selected">Ver todas</button><button data-food="economica">Más económica</button><button data-food="balanceada">Intermedia</button><button data-food="premium">Premium</button></div>
+        <div class="product-grid" id="productGrid"></div><div class="empty-state" id="emptyState" hidden>No encontramos algo con ese nombre. Prueba con “juguete” o “suéter”.</div>
+      </section>
+      <section class="school-banner wrap"><div class="school-doodle">🎄<span>🐶</span></div><div><div class="eyebrow">APRENDER TAMBIÉN ES UN REGALO</div><h2>Una escuela con premios<br />y mucha <em>paciencia.</em></h2><p>Cursos amables para entenderse mejor, paso a pasito y a su ritmo.</p><button class="light-button" data-view="cursos">Ver los cursos <span>→</span></button></div><div class="school-stamp">BUEN<br />PERRO<br /><b>★</b></div></section>
+      <section class="promise-row wrap"><div><span>❄</span><strong>Temporada acogedora</strong><small>Ideas para días fresquitos</small></div><div><span>♡</span><strong>Elegido con cariño</strong><small>Productos para su bienestar</small></div><div><span>🐾</span><strong>Aprenden jugando</strong><small>Escuela respetuosa</small></div></section>
+      <section class="christmas-bottom wrap" id="navidad"><div class="christmas-heading"><div class="eyebrow">LA CUENTA REGRESIVA MÁS PELUDA</div><h2>Navidad ya casi llega <em>♡</em></h2><p>Marca el día en el calendario y descubre la sorpresa de Bowiliño.</p></div><div class="holiday-panels"><article class="calendar-card"><div class="calendar-top"><span>✦ DICIEMBRE <b id="calendarYear">2026</b> ✦</span><span class="calendar-tree">🎄</span></div><div class="calendar-days" aria-hidden="true"><span>LU</span><span>MA</span><span>MI</span><span>JU</span><span>VI</span><span>SÁ</span><span>DO</span></div><div class="calendar-dates" id="calendarDates"></div><div class="countdown-label"><span class="countdown-paw">🐾</span><div><strong>Faltan para Navidad</strong><small>¡Cada día huele más a regalitos!</small></div></div><div class="countdown" aria-live="off"><div><strong id="daysLeft">00</strong><span>días</span></div><i>:</i><div><strong id="hoursLeft">00</strong><span>horas</span></div><i>:</i><div><strong id="minutesLeft">00</strong><span>min</span></div><i>:</i><div><strong id="secondsLeft">00</strong><span>seg</span></div></div></article><article class="surprise-card"><div class="surprise-spark spark-one">✦</div><div class="surprise-spark spark-two">✧</div><div class="surprise-copy"><span class="surprise-kicker">UN REGALITO PARA TI</span><h3>Regalo<br /><em>sorpresa</em></h3><p>¿Qué huellita te va a tocar de sorpresa?</p><button class="surprise-button" id="surpriseButton">¡Descubrir mi regalo! <span>♡</span></button><div class="surprise-result" id="surpriseResult" aria-live="polite" hidden></div></div><div class="surprise-gift" id="surpriseGift" aria-hidden="true"><span class="gift-bow">✦</span><span class="gift-box">🎁</span><span class="gift-paw">🐾</span></div></article></div></section>
+    </main>
+    <footer><a class="footer-brand" href="#inicio">bowiliño<span>♡</span></a><p>Una tienda ficticia para un proyecto escolar. Precios demostrativos en pesos mexicanos.</p><span>Hecho con cariño y patitas · Navidad 2026</span></footer>
+    <div class="scrim" id="scrim" hidden></div><aside class="cart-drawer" id="cartDrawer" aria-label="Tu carrito" aria-hidden="true"><div class="drawer-heading"><div><div class="eyebrow">TU CANASTITA</div><h2>Mi carrito <span>♡</span></h2></div><button class="close-button" id="cartClose" aria-label="Cerrar carrito">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-empty" id="cartEmpty"><span>🧺</span><h3>Tu canastita está vacía</h3><p>Agrega algo bonito para tu compañero.</p><button class="primary-button" id="continueShopping">Seguir explorando</button></div><div class="cart-bottom" id="cartBottom" hidden><div class="cart-total"><span>Total estimado</span><strong id="cartTotal">$0</strong></div><small>Precios demostrativos · el checkout no está conectado.</small><button class="primary-button" id="checkoutButton">Listo, ¡qué emoción! <span>♡</span></button></div></aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
