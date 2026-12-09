@@ -32,7 +32,7 @@ La cuenta de Cloudflare debe tener habilitado un subdominio `workers.dev`. El si
 - Worker: `bowilino-navidad`
 - Base D1: `bowilino-navidad-db`
 - Tabla: `favoritos`
-- Repositorio privado: <https://github.com/andrefederici25-png/bowilino-navidad-cloud>
+- Repositorio público: <https://github.com/andrefederici25-png/bowilino-navidad-cloud>
 
 Para demostrarlo, abre el sitio, pulsa el corazón de un producto, entra a **Favoritos** y recarga la página. El producto debe seguir ahí y el indicador debe decir cuántos están sincronizados. En Cloudflare, entra a **Workers y Pages → bowilino-navidad** para mostrar el Worker y su binding D1; abre la base `bowilino-navidad-db` y selecciona la tabla `favoritos` para mostrar los registros.
 
